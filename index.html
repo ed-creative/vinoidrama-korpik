@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Корпоративный театр «Вино и драма»</title>
+<meta name="description" content="Корпоративный театр «Вино и драма»: вечера-читки для команд, тренинги по публичным выступлениям, клиентские события и программы развития. Санкт-Петербург, Москва и другие города.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- chrome:start -->
+<div class="dock">
+  <div class="wrap dock__in">
+    <a class="dock__logo" href="index.html" aria-label="Корпоративный театр «Вино и драма», главная"><img src="logo.png" alt="Вино и драма"></a>
+    <nav class="nav" aria-label="Разделы"><a href="#repertuar">Репертуар</a><a href="#metod">Метод</a><a href="#forma">Сотрудничество</a><a href="#afishi">Кейсы</a><a href="smeta.html">Смета</a></nav>
+    <a class="btn btn--olive btn--sm" href="https://t.me/vinoidramateam">Узнать цену</a>
+    <button class="burger" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Меню" hidden>
+  <div class="menu__in">
+    <div class="menu__top">
+      <a href="index.html"><img src="logo.png" alt="Вино и драма"></a>
+      <button class="menu__close" type="button" data-menu-close aria-label="Закрыть меню">×</button>
+    </div>
+    <p class="menu__k">Программа сезона</p>
+    <nav class="menu__nav"><a href="komanda.html"><small>Акт I</small>Сплотить команду</a><a href="navyk.html"><small>Акт II</small>Развить навык</a><a href="gosti.html"><small>Акт III</small>Впечатлить гостей</a><a href="razvitie.html"><small>Акт IV</small>Развивать системно</a><a href="#metod"><small>Метод</small>Авторский метод</a><a href="#forma"><small>Формы</small>Сотрудничество</a><a href="#afishi"><small>Кейсы</small>Как это было</a><a href="smeta.html"><small>Касса</small>Смета и состав</a></nav>
+    <div class="menu__cta">
+      <a class="btn btn--olive" href="https://t.me/vinoidramateam">Узнать цену в Telegram</a>
+      <a class="btn btn--line" href="tel:+79119464030">+7 911 946-40-30</a>
+      <p class="menu__meta">mail@vinoidrama.com · @vinoidramateam</p>
+    </div>
+  </div>
+</div>
+<div class="mbar">
+  <a class="btn btn--olive" href="https://t.me/vinoidramateam">Узнать цену</a>
+  <a class="mbar__ph" href="tel:+79119464030" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+</div>
+<!-- chrome:end -->
+
+<!-- ═══════════════ СЦЕНА: ЗАНАВЕС ═══════════════ -->
+<header class="stage" id="top">
+  <img class="stage__photo" src="hero.jpg" alt="Участники корпоративного вечера читают пьесу по ролям при свечах">
+  <div class="stage__veil"></div>
+  <div class="stage__floor"></div>
+
+  <div class="curtain curtain--l" aria-hidden="true"></div>
+  <div class="curtain curtain--r" aria-hidden="true"></div>
+  <div class="stage__spot" aria-hidden="true"></div>
+
+  <div class="stage__in">
+    <div class="topbar">
+      <div class="wrap topbar__in">
+        <a class="topbar__logo" href="#top" aria-label="Вино и драма, наверх">
+          <img src="logo.png" alt="Вино и драма">
+        </a>
+        <nav class="nav" aria-label="Разделы">
+          <a href="#repertuar">Репертуар</a>
+          <a href="#metod">Метод</a>
+          <a href="#forma">Сотрудничество</a>
+          <a href="#afishi">Кейсы</a>
+          <a href="#rabota">Как работаем</a>
+          <a href="smeta.html">Смета</a>
+        </nav>
+        <a class="btn btn--line hide-sm" href="#kassa">Запросить расчёт</a>
+        <button class="burger" type="button" data-menu-open aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+      </div>
+      <svg class="topbar__fringe" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0 0h1200v4c-50 0-50 22-100 22s-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22V0z"/>
+        <path class="trim" d="M0 8c50 0 50 18 100 18s50-18 100-18 50 18 100 18 50-18 100-18 50 18 100 18 50-18 100-18 50 18 100 18 50-18 100-18 50 18 100 18 50-18 100-18 50 18 100 18 50-18 100-18"/>
+      </svg>
+    </div>
+
+    <div class="wrap stage__body">
+      <p class="kicker">Режиссёрские практики для бизнеса · с 2021 года</p>
+      <h1 class="h-hero">Корпоративный театр<br>«Вино&nbsp;и&nbsp;драма»</h1>
+      <p class="lead mw-620" style="margin-top:26px;color:rgba(235,229,218,.92)">
+        Ставим задачу компании как спектакль: со сверхзадачей, ролями, репетицией и развязкой.
+        Команды сближаются, клиенты запоминают, руководители звучат увереннее.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn--olive" href="#repertuar">Открыть репертуар</a>
+        <a class="btn btn--line" href="#kassa">Запросить расчёт</a>
+      </div>
+    </div>
+
+    <div class="wrap" style="padding-bottom:clamp(28px,4vw,52px)">
+      <nav class="cast" aria-label="Для кого">
+        <a href="komanda.html">
+          <span class="cast__k">Командам</span>
+          <p class="cast__v">доверие</p>
+          <p class="cast__d">Общий опыт, после которого проще договариваться и работать вместе</p>
+        </a>
+        <a href="gosti.html">
+          <span class="cast__k">Клиентам</span>
+          <p class="cast__v">впечатление</p>
+          <p class="cast__d">Вечер, в котором гость становится участником истории вашего бренда</p>
+        </a>
+        <a href="navyk.html">
+          <span class="cast__k">Руководителям</span>
+          <p class="cast__v">голос</p>
+          <p class="cast__d">Уверенность на сцене, в переговорах и перед камерой</p>
+        </a>
+        <a href="#forma">
+          <span class="cast__k">HR и агентствам</span>
+          <p class="cast__v">архитектура</p>
+          <p class="cast__d">Модули под задачи года, бюджетный цикл и календарь проекта</p>
+        </a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+<!-- ═══════════════ ФРИЗ: ЦИФРЫ ═══════════════ -->
+<section class="frieze" aria-label="Проект в цифрах">
+  <div class="wrap frieze__in">
+    <div class="frieze__i rise">
+      <p class="frieze__n"><span data-count="150">150</span>+</p>
+      <p class="frieze__l">событий с 2021 года</p>
+    </div>
+    <!-- ЗАГЛУШКА: подставьте число корпоративных клиентов -->
+    <div class="frieze__i rise d1 todo">
+      <p class="frieze__n">[NN]</p>
+      <p class="frieze__l">корпоративных клиентов</p>
+    </div>
+    <!-- ЗАГЛУШКА: подставьте долю повторных обращений -->
+    <div class="frieze__i rise d2 todo">
+      <p class="frieze__n">[NN]%</p>
+      <p class="frieze__l">компаний возвращаются</p>
+    </div>
+    <div class="frieze__i rise d3">
+      <p class="frieze__n">5 стран</p>
+      <p class="frieze__l">Россия, ОАЭ, Франция, Аргентина, США</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ СВЕРХЗАДАЧА: УЗНАЁТЕ СВОЮ КОМАНДУ ═══════════════ -->
+<section class="sec sec--light" id="super">
+  <div class="wrap">
+    <div class="recog">
+      <div class="rise">
+        <p class="kicker">Сверхзадача</p>
+        <h2 class="h-xl">Узнаёте свою команду?</h2>
+        <p class="lead" style="margin-top:22px">
+          Каждая постановка начинается с вопроса режиссёра: ради чего мы это играем?
+          Станиславский называл ответ сверхзадачей.
+        </p>
+        <p style="margin-top:16px">
+          В компании сверхзадача — это результат, который нужен команде именно сейчас.
+          Найдите свою ситуацию: с неё начнётся разговор, а мы предложим сценарий.
+        </p>
+      </div>
+      <p class="swipe-hint" aria-hidden="true">листайте</p>
+<div class="bubbles">
+        <a class="bub rise d0" href="#act-1">
+          <span class="bub__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c0-3 2.5-5.4 5.5-5.4s5.5 2.4 5.5 5.4"/><circle cx="17" cy="9" r="2.3"/><path d="M15.8 13.8c2.6-.3 4.7 1.8 4.7 4.6"/></svg>Сплочение</span>
+          <q>Хотим, чтобы команда стала ближе</q>
+          <span class="bub__go">Акт I</span>
+        </a>
+        <a class="bub rise d1" href="#act-1">
+          <span class="bub__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l-.6 6a3.4 3.4 0 0 1-6.8 0z"/><path d="M12 12.5V20M8.5 20.5h7"/></svg>Итоги года</span>
+          <q>Ищем итоги года с содержанием и сюжетом</q>
+          <span class="bub__go">Акт I</span>
+        </a>
+        <a class="bub rise d2" href="#act-2">
+          <span class="bub__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>Выступления</span>
+          <q>Эксперты теряются перед аудиторией</q>
+          <span class="bub__go">Акт II</span>
+        </a>
+        <a class="bub rise d0" href="#act-3">
+          <span class="bub__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.5 5.2 5.7.8-4.1 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4.1-4 5.7-.8z"/></svg>Клиенты</span>
+          <q>Нужен вечер, который клиенты запомнят</q>
+          <span class="bub__go">Акт III</span>
+        </a>
+        <a class="bub rise d1" href="#act-4">
+          <span class="bub__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h4v-4h4v-4h4V7h4"/><path d="M16 4h4v4"/></svg>Развитие</span>
+          <q>Растим своих спикеров на год вперёд</q>
+          <span class="bub__go">Акт IV</span>
+        </a>
+        <a class="bub rise d2" href="#forma">
+          <span class="bub__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/></svg>Агентствам</span>
+          <q>Ищем яркий модуль в проект клиента</q>
+          <span class="bub__go">Сотрудничество</span>
+        </a>
+      </div>
+    </div>
+    <div class="gains rise">
+      <p class="kicker" style="flex-basis:100%;margin:0">В любом сценарии вы получаете</p>
+      <div class="gain"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><div><b>Управляемое событие</b><span>Сценарий с таймингом и один ответственный</span></div></div><div class="gain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c5 1.5 11 1.5 16 0v6a8 8 0 0 1-16 0z"/><path d="M8.5 10.5h1.5M14 10.5h1.5M9 15c1.8 1.4 4.2 1.4 6 0"/></svg><div><b>Поведение через практику</b><span>Новое действие пробуется в роли и уходит в работу</span></div></div><div class="gain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9.5h8M8 12h5"/></svg><div><b>Общий язык в команде</b><span>Совместный опыт, на который потом ссылаются</span></div></div><div class="gain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.5h6"/></svg><div><b>Закрывающие документы</b><span>Договор, акт, счёт; налоги в цене</span></div></div>
+    </div>
+  </div>
+</section>
+
+<svg class="valance" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true">
+  <path fill="currentColor" d="M0 0h1200v12c-50 0-50 22-100 22s-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22V0z"/>
+</svg>
+
+<!-- ═══════════════ КИНОПЛЁНКА ═══════════════ -->
+<div class="reel" aria-label="Кадры с корпоративных вечеров">
+  <div class="reel__track"><div class="reel__belt">
+    <img src="candle-read.jpg" alt="Чтение при свечах" loading="lazy">
+    <img src="laugh-stand.jpg" alt="Участница читает роль и смеётся" loading="lazy">
+    <img src="podiums.jpg" alt="Участники в образах у пюпитров" loading="lazy">
+    <img src="reader-man.jpg" alt="Участник читает текст роли" loading="lazy">
+    <img src="chandelier.jpg" alt="Зал с люстрой, гости читают" loading="lazy">
+    <img src="women-wine.jpg" alt="Гостьи смеются с бокалами" loading="lazy">
+    <img src="candle-portrait.jpg" alt="Вечер при свечах" loading="lazy">
+    <img src="toast-candles.jpg" alt="Тост при свечах" loading="lazy">
+  
+    <img src="candle-read.jpg" aria-hidden="true" alt="Чтение при свечах" loading="lazy">
+    <img src="laugh-stand.jpg" aria-hidden="true" alt="Участница читает роль и смеётся" loading="lazy">
+    <img src="podiums.jpg" aria-hidden="true" alt="Участники в образах у пюпитров" loading="lazy">
+    <img src="reader-man.jpg" aria-hidden="true" alt="Участник читает текст роли" loading="lazy">
+    <img src="chandelier.jpg" aria-hidden="true" alt="Зал с люстрой, гости читают" loading="lazy">
+    <img src="women-wine.jpg" aria-hidden="true" alt="Гостьи смеются с бокалами" loading="lazy">
+    <img src="candle-portrait.jpg" aria-hidden="true" alt="Вечер при свечах" loading="lazy">
+    <img src="toast-candles.jpg" aria-hidden="true" alt="Тост при свечах" loading="lazy">
+  </div></div>
+</div>
+
+
+<!-- ═══════════════ РЕПЕРТУАР: АФИША С ПЕРЕКЛЮЧЕНИЕМ ═══════════════ -->
+<section class="sec sec--dark" id="repertuar">
+  <div class="wrap">
+    <div class="split rise" style="align-items:end">
+      <div>
+        <p class="kicker">Репертуар корпоративного направления</p>
+        <h2 class="h-xl">Четыре сценария под четыре запроса</h2>
+      </div>
+      <p class="lead" style="margin:0">Каждый акт — самостоятельная постановка со своей задачей, форматом и результатом.
+        Выберите тот, что ближе вашей команде сейчас, или соберите сезон из нескольких.</p>
+    </div>
+
+    <div class="rep-tabs rise d1" role="tablist" aria-label="Сценарии">
+      <button class="rep-tab" role="tab" id="tab-1" aria-controls="act-1" aria-selected="true" tabindex="0">
+        <span class="rep-tab__n">АКТ I</span>
+        <span class="rep-tab__t">Сплотить и вдохновить команду</span>
+        <span class="rep-tab__s">Вечер-читка</span>
+      </button>
+      <button class="rep-tab" role="tab" id="tab-2" aria-controls="act-2" aria-selected="false" tabindex="-1">
+        <span class="rep-tab__n">АКТ II</span>
+        <span class="rep-tab__t">Развить навык</span>
+        <span class="rep-tab__s">Тренинги и практикумы</span>
+      </button>
+      <button class="rep-tab" role="tab" id="tab-3" aria-controls="act-3" aria-selected="false" tabindex="-1">
+        <span class="rep-tab__n">АКТ III</span>
+        <span class="rep-tab__t">Впечатлить гостей и клиентов</span>
+        <span class="rep-tab__s">Клиентские события</span>
+      </button>
+      <button class="rep-tab" role="tab" id="tab-4" aria-controls="act-4" aria-selected="false" tabindex="-1">
+        <span class="rep-tab__n">АКТ IV</span>
+        <span class="rep-tab__t">Развивать людей системно</span>
+        <span class="rep-tab__s">Программы развития</span>
+      </button>
+    </div>
+    <div class="rep-stage rise d2">
+      <div class="rep-panel is-on" role="tabpanel" id="act-1" aria-labelledby="tab-1">
+        <div class="rep-ph">
+          <img src="table-roses.jpg" alt="Команда за общим столом во время читки" loading="lazy">
+          <p class="rep-num"><small>АКТ</small>I</p>
+        </div>
+        <div class="rep-body">
+          <q class="rep-q">Хотим, чтобы команда стала ближе и сильнее</q>
+          <h3>Сплотить и вдохновить команду</h3>
+          <p class="rep-one">Вечер, на котором коллеги читают пьесу по ролям под руководством режиссёра и открывают друг друга заново.</p>
+          <ul class="facts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12V4h8l9 9-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></svg>Читка пьесы</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.6 2.9-6.3 6.5-6.3s6.5 2.7 6.5 6.3"/></svg>10–200 гостей</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5h4"/></svg>2,5–3 часа</li></ul>
+          <p class="rep-res"><b>Результат:</b> доверие, общий опыт и живая коммуникация в команде</p>
+          <p class="forwho"><b>Для кого</b>HR · руководители подразделений · организаторы итогов года</p>
+          <div class="rep-actions">
+            <a class="btn btn--brown" href="komanda.html">Подробнее об акте →</a>
+            <a class="tkt" href="https://t.me/vinoidramateam"><span class="tkt__a"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>Узнать цену</span><span class="tkt__b">Акт I</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="rep-panel" role="tabpanel" id="act-2" aria-labelledby="tab-2" hidden>
+        <div class="rep-ph">
+          <img src="speak-mic.jpg" alt="Участница выступает с микрофоном" loading="lazy">
+          <p class="rep-num"><small>АКТ</small>II</p>
+        </div>
+        <div class="rep-body">
+          <q class="rep-q">Эксперты знают всё, но теряются перед аудиторией</q>
+          <h3>Развить навык</h3>
+          <p class="rep-one">Тренинги и практикумы, где коммуникация тренируется актёрскими техниками в действии.</p>
+          <ul class="facts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12V4h8l9 9-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></svg>Тренинг, практикум</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.6 2.9-6.3 6.5-6.3s6.5 2.7 6.5 6.3"/></svg>10–30 участников</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5h4"/></svg>2–3 часа</li></ul>
+          <p class="rep-res"><b>Результат:</b> уверенные выступления, контакт с аудиторией, готовность высказываться</p>
+          <p class="forwho"><b>Для кого</b>продажи и сервис · эксперты · HR и L&amp;D</p>
+          <div class="rep-actions">
+            <a class="btn btn--brown" href="navyk.html">Подробнее об акте →</a>
+            <a class="tkt" href="https://t.me/vinoidramateam"><span class="tkt__a"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>Узнать цену</span><span class="tkt__b">Акт II</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="rep-panel" role="tabpanel" id="act-3" aria-labelledby="tab-3" hidden>
+        <div class="rep-ph">
+          <img src="laugh-wine.jpg" alt="Гостьи смеются с бокалами вина" loading="lazy">
+          <p class="rep-num"><small>АКТ</small>III</p>
+        </div>
+        <div class="rep-body">
+          <q class="rep-q">Клиенты видели всё — хотим, чтобы запомнили именно нас</q>
+          <h3>Впечатлить гостей и клиентов</h3>
+          <p class="rep-one">Клиентский или имиджевый вечер, в котором гости становятся участниками истории вашего бренда.</p>
+          <ul class="facts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12V4h8l9 9-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></svg>Вечер, лекция, тур</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.6 2.9-6.3 6.5-6.3s6.5 2.7 6.5 6.3"/></svg>до 200 гостей</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5h4"/></svg>один вечер</li></ul>
+          <p class="rep-res"><b>Результат:</b> запоминаемость бренда, лояльность и повод вернуться</p>
+          <p class="forwho"><b>Для кого</b>маркетинг и PR · клиентский сервис · клубы и сообщества</p>
+          <div class="rep-actions">
+            <a class="btn btn--brown" href="gosti.html">Подробнее об акте →</a>
+            <a class="tkt" href="https://t.me/vinoidramateam"><span class="tkt__a"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>Узнать цену</span><span class="tkt__b">Акт III</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="rep-panel" role="tabpanel" id="act-4" aria-labelledby="tab-4" hidden>
+        <div class="rep-ph">
+          <img src="listen.jpg" alt="Участники программы слушают ведущего" loading="lazy">
+          <p class="rep-num"><small>АКТ</small>IV</p>
+        </div>
+        <div class="rep-body">
+          <q class="rep-q">Растим своих спикеров на год вперёд</q>
+          <h3>Развивать людей системно</h3>
+          <p class="rep-one">Программа на несколько месяцев: модули, практика между встречами и финальный показ результата.</p>
+          <ul class="facts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12V4h8l9 9-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></svg>Курс, клуб, трек</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.6 2.9-6.3 6.5-6.3s6.5 2.7 6.5 6.3"/></svg>от 12 часов</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5h4"/></svg>до 6 месяцев</li></ul>
+          <p class="rep-res"><b>Результат:</b> сильные внутренние спикеры и навык, закреплённый практикой</p>
+          <p class="forwho"><b>Для кого</b>HR и L&amp;D · первые лица · ключевые спикеры</p>
+          <div class="rep-actions">
+            <a class="btn btn--brown" href="razvitie.html">Подробнее об акте →</a>
+            <a class="tkt" href="https://t.me/vinoidramateam"><span class="tkt__a"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>Узнать цену</span><span class="tkt__b">Акт IV</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ МЕТОД: ЧЕТЫРЕ ОПОРЫ ═══════════════ -->
+<section class="sec sec--light" id="metod">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div class="rise">
+        <p class="kicker">Что лежит в основе каждого формата</p>
+        <h2 class="h-xl">Авторский метод «Вино&nbsp;и&nbsp;драма»</h2>
+      </div>
+      <p class="lead rise d1" style="margin:0">
+        Четыре опоры театра, которые одинаково работают на сцене и в переговорной.
+        Метод создан режиссёром Анной Зуммер, его ведут режиссёры и тренеры проекта.
+      </p>
+    </div>
+    <div class="pillars">
+      <article class="pillar rise d0">
+        <svg class="pillar__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 12H3z"/><ellipse cx="12" cy="17" rx="9" ry="3"/><circle cx="12" cy="4" r="1.6"/></svg>
+        <p class="pillar__th">Мизансцена</p>
+        <h3>Пространство</h3>
+        <p>Свет, рассадка и звук выстроены так, чтобы каждый видел и слышал каждого.</p>
+        <p class="pillar__biz">Атмосфера, в которую включается вся группа.</p>
+      </article>
+      <article class="pillar rise d1">
+        <svg class="pillar__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg>
+        <p class="pillar__th">Роль</p>
+        <h3>Безопасность</h3>
+        <p>Роль даёт право попробовать, рискнуть и ошибиться.</p>
+        <p class="pillar__biz">Люди раскрываются за пределами должности и иерархии.</p>
+      </article>
+      <article class="pillar rise d2">
+        <svg class="pillar__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v6H6z"/><path d="M5 10h14M7.5 10 5.5 20.5M16.5 10l2 10.5M8.5 15.5h7"/></svg>
+        <p class="pillar__th">Режиссура</p>
+        <h3>Режиссёр</h3>
+        <p>Держит рамку, темп и бережность, ведёт группу к результату.</p>
+        <p class="pillar__biz">Профессиональная фасилитация, где у каждого есть место.</p>
+      </article>
+      <article class="pillar rise d3">
+        <svg class="pillar__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15"/><path d="M4 20v-5h5"/></svg>
+        <p class="pillar__th">Разбор сцены</p>
+        <h3>Рефлексия</h3>
+        <p>После действия разбираем, что произошло и что берём с собой.</p>
+        <p class="pillar__biz">Впечатление превращается в выводы и договорённости.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ ФОРМЫ СОТРУДНИЧЕСТВА ═══════════════ -->
+<section class="sec sec--light" id="forma" style="padding-top:0">
+  <div class="wrap">
+    <div class="split" style="align-items:end;margin-bottom:clamp(30px,3.5vw,46px)">
+      <div class="rise">
+        <p class="kicker">Как мы работаем</p>
+        <h2 class="h-xl">Три формы сотрудничества</h2>
+      </div>
+      <p class="lead rise d1" style="margin:0">Выбирайте глубину участия: от одного события до стратегического партнёрства на год.</p>
+    </div>
+
+    <p class="swipe-hint" aria-hidden="true">листайте</p>
+<div class="tiers">
+      <article class="tier rise">
+        <div class="tier__top"><span class="tier__n">I</span><span class="pill pill--sienna">Проект</span></div>
+        <h3 class="h-m">Разовое взаимодействие</h3>
+        <p>Одно событие или один тренинг под конкретный повод.</p>
+        <dl class="dl">
+          <dt>Горизонт</dt><dd>Один вечер или одна сессия</dd>
+          <dt>Получаете</dt><dd>Готовый формат: программа на вашей площадке или вечер под ключ</dd>
+          <dt>Подходит</dt><dd>Первое знакомство с форматом, итоги года, клиентский день</dd>
+        </dl>
+        <a class="tkt" href="https://t.me/vinoidramateam"><span class="tkt__a">Сделать расчёт</span><span class="tkt__b">1 событие</span></a>
+      </article>
+
+      <article class="tier rise d1">
+        <div class="tier__top"><span class="tier__n">II</span><span class="pill pill--sienna">Агентствам</span></div>
+        <h3 class="h-m">Для event-агентств</h3>
+        <p>Встраиваем «Вино и драму» в программу вашего клиента.</p>
+        <dl class="dl">
+          <dt>Горизонт</dt><dd>По графику вашего проекта</dd>
+          <dt>Получаете</dt><dd>Режиссёр, текст и проведение; проект и клиент остаются за вами</dd>
+          <dt>Условия</dt><dd>Партнёрское вознаграждение агентству</dd>
+        </dl>
+        <a class="tkt" href="https://t.me/vinoidramateam"><span class="tkt__a">Условия для агентств</span><span class="tkt__b">B2B2C</span></a>
+      </article>
+
+      <article class="tier tier--3 rise d2">
+        <div class="tier__top"><span class="tier__n">III</span><span class="pill pill--gold">Год</span></div>
+        <h3 class="h-m">Стратегическое партнёрство</h3>
+        <p>События и обучение в одной рамке на период.</p>
+        <dl class="dl">
+          <dt>Горизонт</dt><dd>От квартала до года</dd>
+          <dt>Получаете</dt><dd>Календарь событий и программ, одна команда, которая знает вашу культуру</dd>
+          <dt>Условия</dt><dd>Согласованы на период, приоритет в датах</dd>
+        </dl>
+        <a class="tkt" href="https://t.me/vinoidramateam"><span class="tkt__a">Обсудить партнёрство</span><span class="tkt__b">Сезон</span></a>
+      </article>
+    </div>
+
+    <p class="small rise" style="margin-top:30px">Базовые города: Санкт-Петербург и Москва. Выезды в другие города и страны рассчитываем отдельно.</p>
+  </div>
+</section>
+
+
+<!-- ═══════════════ КАК УСТРОЕНА РАБОТА ═══════════════ -->
+<section class="sec sec--ink" id="rabota">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div class="rise">
+        <p class="kicker">Постановочный процесс</p>
+        <h2 class="h-xl">От разбора до рецензии</h2>
+      </div>
+      <p class="lead rise d1" style="margin:0">Четыре этапа, одинаковые для вечера и для программы. На каждом у вас есть понятный результат на руках.</p>
+    </div>
+
+    <div class="runsheet rise">
+      <article class="rs rise">
+        <p class="rs__k">Этап 1</p>
+        <h3>Разбор</h3>
+        <p>Созвон на 20–30 минут: повод, состав участников, что должно измениться после события.</p>
+        <p class="rs__out"><span>На выходе:</span> формат и предварительная смета</p>
+      </article>
+      <article class="rs rise d1">
+        <p class="rs__k">Этап 2</p>
+        <h3>Репетиция</h3>
+        <p>Подбор текста, распределение ролей под состав гостей, согласование площадки, света и звука.</p>
+        <p class="rs__out"><span>На выходе:</span> сценарий с таймингом и договор</p>
+      </article>
+      <article class="rs rise d2">
+        <p class="rs__k">Этап 3</p>
+        <h3>Премьера</h3>
+        <p>Вечер или сессия. Режиссёр ведёт процесс, координатор держит тайминг и стыковку с площадкой.</p>
+        <p class="rs__out"><span>На выходе:</span> событие и фотографии</p>
+      </article>
+      <article class="rs rise d3">
+        <p class="rs__k">Этап 4</p>
+        <h3>Рецензия</h3>
+        <p>Собираем обратную связь участников и сверяемся со сверхзадачей, которую поставили на разборе.</p>
+        <p class="rs__out"><span>На выходе:</span> выводы и закрывающие документы</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ АФИШИ: КЕЙСЫ ═══════════════ -->
+<section class="sec sec--dark" id="afishi">
+  <div class="wrap">
+    <div class="rise">
+      <p class="script script--m script--gold">как это было</p>
+      <h2 class="h-xl" style="margin-top:6px">От Петербурга до Дубая</h2>
+    </div>
+
+    <div class="tabs rise d1" role="group" aria-label="Фильтр кейсов">
+      <button class="tab" type="button" data-f="all" aria-pressed="true">Все</button>
+      <button class="tab" type="button" data-f="team" aria-pressed="false">Командные вечера</button>
+      <button class="tab" type="button" data-f="client" aria-pressed="false">Клиентские события</button>
+      <button class="tab" type="button" data-f="skill" aria-pressed="false">Тренинги и лекции</button>
+    </div>
+
+    <p class="swipe-hint" aria-hidden="true">листайте</p>
+<div class="posters" id="cases">
+      <article class="poster rise" data-c="team">
+        <img class="poster__img" src="table-roses.jpg" alt="Большой стол на корпоративном вечере" loading="lazy">
+        <div class="poster__in">
+          <span class="poster__k">Командный вечер</span>
+          <h3>Топ-менеджмент «Газпром нефти»</h3>
+          <p class="poster__m">30 гостей · Петербург</p>
+          <p>Преимущественно мужская компания читала пьесу современного драматурга. Участники примерили
+            образы простых работяг, и привычные рабочие роли сменились театральными под громкий смех.</p>
+        </div>
+      </article>
+
+      <article class="poster rise d1" data-c="client">
+        <img class="poster__img" src="listen.jpg" alt="Гости слушают ведущего" loading="lazy">
+        <div class="poster__in">
+          <span class="poster__k">Сообщество</span>
+          <h3>Студенты и выпускники SKOLKOVO</h3>
+          <p class="poster__m">45 гостей · Москва</p>
+          <p>Актёрский тренинг снял первую скованность, и к финалу участники выхватывали друг у друга
+            микрофон, чтобы выйти на «сцену».</p>
+        </div>
+      </article>
+
+      <article class="poster rise d2" data-c="team">
+        <img class="poster__img" src="laugh-men.jpg" alt="Участники смеются над текстом роли" loading="lazy">
+        <div class="poster__in">
+          <span class="poster__k">Командный вечер</span>
+          <h3>Вертолётная компания</h3>
+          <p class="poster__m">45 гостей · Дубай</p>
+          <p>Русскоязычная команда, грузинский ресторан и вертолёты сложились в «Мимино».
+            Знакомая история вписалась в атмосферу, и к чтению присоединились все гости.</p>
+        </div>
+      </article>
+
+      <article class="poster rise" data-c="team">
+        <img class="poster__img" src="reader.jpg" alt="Участница читает текст роли" loading="lazy">
+        <div class="poster__in">
+          <span class="poster__k">Командный вечер</span>
+          <h3>Команда образовательных сервисов</h3>
+          <p class="poster__m">26 гостей · Петербург</p>
+          <p>Читали «Большую перемену» на кораблике. Участники делились школьными историями,
+            и сюжет обрастал собственными воспоминаниями команды.</p>
+        </div>
+      </article>
+
+      <article class="poster rise d1" data-c="client">
+        <img class="poster__img" src="women-wine.jpg" alt="Гостьи с бокалами на клубном вечере" loading="lazy">
+        <div class="poster__in">
+          <span class="poster__k">Закрытый клуб</span>
+          <h3>Вип-резиденты Club 500</h3>
+          <p class="poster__m">Закрытое событие · Москва</p>
+          <p>Вечер-читка как часть клубной программы для резидентов делового сообщества.</p>
+        </div>
+      </article>
+
+      <article class="poster rise d2" data-c="client">
+        <img class="poster__img" src="laugh-wine.jpg" alt="Гости смеются с бокалами" loading="lazy">
+        <div class="poster__in">
+          <span class="poster__k">Партнёрский вечер</span>
+          <h3>Клиентский вечер с Omega Events</h3>
+          <p class="poster__m">37 гостей · Москва · ноябрь 2026</p>
+          <p>Совместное событие с event-агентством: демонстрация формата для корпоративных заказчиков
+            и прошлых клиентов проекта, с нетворкингом после показа.</p>
+        </div>
+      </article>
+
+      <!-- ЗАГОТОВКА: заполните и удалите класс poster--draft -->
+      <article class="poster poster--draft rise" data-c="skill">
+        <div class="poster__in">
+          <span class="poster__k">Тренинг</span>
+          <h3>[Тренинг «Свобода говорить» — компания или отрасль]</h3>
+          <p class="poster__m">[N участников · город · месяц]</p>
+          <p>[Запрос клиента → что сделали → что изменилось в команде]</p>
+        </div>
+      </article>
+
+      <!-- ЗАГОТОВКА: заполните и удалите класс poster--draft -->
+      <article class="poster poster--draft rise d1" data-c="skill">
+        <div class="poster__in">
+          <span class="poster__k">Лекция</span>
+          <h3>[Лекция с драматургией — тема и заказчик]</h3>
+          <p class="poster__m">[N гостей · город · месяц]</p>
+          <p>[Тема лекции, сколько интерактивных сцен, как реагировали гости]</p>
+        </div>
+      </article>
+
+      <!-- ЗАГОТОВКА: заполните и удалите класс poster--draft -->
+      <article class="poster poster--draft rise d2" data-c="team">
+        <div class="poster__in">
+          <span class="poster__k">Командный вечер</span>
+          <h3>[Свежий кейс сезона 2026]</h3>
+          <p class="poster__m">[N гостей · город · месяц]</p>
+          <p>[Задача заказчика → формат вечера → результат для команды]</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="banner rise" style="margin-top:36px">
+      <div>
+        <p class="kicker" style="margin-bottom:8px">Отдельно по тренингам</p>
+        <p style="margin:0">Корпоративные клиенты Анны Зуммер как эксперта по публичным выступлениям:
+          <b style="color:var(--gold)">Газпром нефть, Лукойл, Минстрой РФ, «Эталон»</b>.</p>
+      </div>
+      <a class="btn btn--line" href="navyk.html">Смотреть тренинги →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ ТРУППА ═══════════════ -->
+<section class="sec sec--light" id="truppa">
+  <div class="wrap">
+    <div class="rise" style="padding-bottom:40px;margin-bottom:clamp(40px,5vw,64px);border-bottom:1px solid var(--line-l)">
+      <p class="kicker" style="margin-bottom:22px">Нам доверяют</p>
+      <div class="logos">
+        <img src="https://vinoidrama.com/upload/iblock/dd3/peq6qqnhd74vo0t7a7r0xfksq4vzbphz.webp" alt="Газпром нефть" loading="lazy">
+        <img src="https://vinoidrama.com/upload/iblock/09a/1b8sbtxebfohfnuqeqlia1ynha8dv0vv.webp" alt="SKOLKOVO" loading="lazy">
+        <img src="https://vinoidrama.com/upload/iblock/825/nrzes6i9gfuijruzgd83ae1a4a8gj159.webp" alt="Lotte Hotel" loading="lazy">
+        <img src="https://vinoidrama.com/upload/iblock/c5f/uiclvqsu97nvrtmw09msm9kv3vngvs5j.webp" alt="Coca-Cola" loading="lazy">
+        <img src="https://vinoidrama.com/upload/iblock/705/1s9olqatibq7nt5vo127x3gmeoihh6ve.webp" alt="НИУ ВШЭ" loading="lazy">
+        <img src="https://vinoidrama.com/upload/iblock/935/xdfbhn7rfaijcw6rty7mdi9onuvepi48.webp" alt="Alma Valley" loading="lazy">
+        <img src="https://vinoidrama.com/upload/iblock/6fd/gnht25917x7ac1wpoq6rfozgvaf0c9k0.webp" alt="Grand Hotel" loading="lazy">
+      </div>
+    </div>
+
+    <div class="troupe">
+      <div class="troupe__ph rise">
+        <img src="founders.webp" alt="Анна Зуммер и Анна Шевченко, основатели проекта" loading="lazy">
+        <div class="troupe__nm"><span>Анна Зуммер</span><span>Анна Шевченко</span></div>
+      </div>
+      <div class="rise d1">
+        <p class="script script--m">труппа</p>
+        <h2 class="h-l" style="margin-top:6px">Команда режиссёров и тренеров</h2>
+        <p class="lead" style="margin-top:18px">Режиссёры-ведущие и тренеры проекта работают по единой методике.
+          Команду собираем под задачу, масштаб и город.</p>
+        <div class="who" style="margin-top:28px">
+          <div>
+            <b>Анна Зуммер — основатель, автор метода</b>
+            <p>Театральный режиссёр, международный эксперт по публичным выступлениям. Более 15 лет в театре,
+              десятки спектаклей в Петербурге, Тюмени, Уфе и других городах. Посол программы «Родные города»
+              Газпром нефти. Ведёт тренинговое и обучающее направление.</p>
+          </div>
+          <div>
+            <b>Анна Шевченко — сооснователь</b>
+            <p>Руководитель проектов с опытом в event- и образовательной сфере. Отвечает за стратегическое
+              развитие и организационную часть.</p>
+          </div>
+          <div>
+            <b>Режиссёры-ведущие и тренеры проекта</b>
+            <p>Профессиональные режиссёры и педагоги по актёрскому мастерству. Среди них Татьяна Патракова —
+              актриса театра и кино, тренер по проявленности и внутренней свободе.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="valance valance--up" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true" style="color:var(--ink)">
+  <path fill="currentColor" d="M0 0h1200v12c-50 0-50 22-100 22s-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22-50 22-100 22-50-22-100-22V0z"/>
+</svg>
+
+
+<!-- ═══════════════ ПОКЛОН ═══════════════ -->
+<section class="bow" id="kassa">
+  <img class="bow__bg" src="curtain.jpg" alt="" loading="lazy">
+  <div class="bow__veil"></div>
+  <div class="wrap bow__in">
+    <div class="rise">
+      <p class="script script--m script--gold">давайте посчитаем</p>
+      <h2 class="h-xl" style="margin-top:10px">Расскажите о задаче — предложим формат и смету</h2>
+      <p class="lead" style="margin-top:20px;color:rgba(235,229,218,.92)">
+        Повод, дата и город, примерное число участников: этого достаточно для первого расчёта.
+        Остальное уточним на коротком созвоне.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn--olive" href="https://t.me/vinoidramateam">Написать в Telegram</a>
+        <a class="btn btn--line" href="mailto:mail@vinoidrama.com">mail@vinoidrama.com</a>
+      </div>
+      <p class="small" style="margin-top:22px">Евгения Дядюн, координатор проектов · <a href="tel:+79119464030">+7 911 946-40-30</a></p>
+    </div>
+    <div class="pols rise d2" aria-hidden="true">
+      <figure class="p1"><img src="laugh-stand.jpg" alt="" loading="lazy"><figcaption>первая читка</figcaption></figure>
+      <figure class="p2"><img src="toast-candles.jpg" alt="" loading="lazy"><figcaption>антракт</figcaption></figure>
+      <figure class="p3"><img src="candle-read.jpg" alt="" loading="lazy"><figcaption>поклон</figcaption></figure>
+      <img class="bow__hand" src="hand-glass.webp" alt="">
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ ПОДВАЛ ═══════════════ -->
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="logo.png" alt="Вино и драма">
+    <div class="foot__c">
+      <a href="komanda.html">Акт I · Сплотить команду</a>
+      <a href="navyk.html">Акт II · Развить навык</a>
+      <a href="gosti.html">Акт III · Впечатлить гостей</a>
+      <a href="razvitie.html">Акт IV · Развивать системно</a>
+      <a href="smeta.html">Смета и состав</a>
+    </div>
+    <div class="foot__c">
+      <a href="https://t.me/vinoidramateam">Telegram @vinoidramateam</a>
+      <a href="https://t.me/vinoidrama">Канал @vinoidrama</a>
+      <a href="mailto:mail@vinoidrama.com">mail@vinoidrama.com</a>
+      <a href="tel:+79119464030">+7 911 946-40-30</a>
+      <a href="https://vinoidrama.com">vinoidrama.com</a>
+    </div>
+    <div class="small" style="max-width:320px;line-height:1.6">
+      <p>© 2026 «Вино и драма». Все права защищены.</p>
+      <p>ИП Масликова Анна Николаевна<br>ОГРНИП 323784700352991, ИНН 860806422103</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.05});
+  document.querySelectorAll('.rise').forEach(function(n){io.observe(n)});
+
+  /* счётчики */
+  var co=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return; co.unobserve(e.target);
+      var el=e.target,to=+el.getAttribute('data-count'),t0=null;
+      if(reduce){el.textContent=to;return;}
+      function step(t){ if(!t0)t0=t; var k=Math.min(1,(t-t0)/1600); el.textContent=Math.round(to*(1-Math.pow(1-k,3))); if(k<1)requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
+  },{threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(function(n){co.observe(n)});
+
+  /* свет за курсором */
+  var st=document.querySelector('.stage');
+  if(st&&!reduce){ st.addEventListener('mousemove',function(e){ var r=st.getBoundingClientRect();
+    st.style.setProperty('--x',(e.clientX-r.left)+'px'); st.style.setProperty('--y',(e.clientY-r.top)+'px'); }); }
+
+  /* репертуар */
+  var tabs=[].slice.call(document.querySelectorAll('.rep-tab'));
+  function show(i,focus){
+    tabs.forEach(function(t,j){
+      var on=j===i, p=document.getElementById(t.getAttribute('aria-controls'));
+      t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1;
+      p.hidden=!on; p.classList.toggle('is-on',on);
+    });
+    var c=tabs[i].parentNode; if(c.scrollWidth>c.clientWidth+4) c.scrollTo({left:tabs[i].offsetLeft-20,behavior:reduce?'auto':'smooth'});
+    if(focus) tabs[i].focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(i)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ e.preventDefault();
+        show((i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length,true); }
+    });
+  });
+  function fromHash(){
+    var m=location.hash.match(/^#act-(\d)$/);
+    if(m&&tabs[m[1]-1]){ show(m[1]-1); document.getElementById('repertuar').scrollIntoView({behavior:reduce?'auto':'smooth'}); }
+  }
+  window.addEventListener('hashchange',fromHash); fromHash();
+
+  /* фильтр кейсов */
+  document.querySelectorAll('.tab').forEach(function(t){
+    t.addEventListener('click',function(){
+      var f=t.getAttribute('data-f');
+      document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});
+      document.querySelectorAll('#cases .poster').forEach(function(c){ c.hidden=!(f==='all'||c.getAttribute('data-c')===f); });
+    });
+  });
+})();
+</script>
+<script src="site.js"></script>
+</body>
+</html>
